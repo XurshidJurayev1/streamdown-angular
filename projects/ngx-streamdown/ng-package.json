@@ -1,0 +1,23 @@
+{
+  "$schema": "../../node_modules/ng-packagr/ng-package.schema.json",
+  "dest": "../../dist/streamdown-angular",
+  "lib": {
+    "entryFile": "src/public-api.ts"
+  },
+  "assets": [
+    "./LICENSE",
+    "./NOTICE"
+  ],
+  "allowedNonPeerDependencies": [
+    "tslib",
+    "unified",
+    "remark-parse",
+    "remark-gfm",
+    "remark-rehype",
+    "rehype-raw",
+    "rehype-sanitize",
+    "remend",
+    "clsx",
+    "marked"
+  ]
+}

@@ -1,0 +1,23 @@
+ngx-streamdown
+==============
+
+This project is an Angular port of Streamdown.
+
+Original work:
+  Streamdown
+  Copyright 2023 Vercel, Inc.
+  Source: https://github.com/vercel/streamdown
+  Licensed under the Apache License, Version 2.0.
+
+This Angular port ("ngx-streamdown") contains modifications and new code
+derived from and inspired by the original Streamdown source. In accordance
+with Section 4 of the Apache License 2.0, the following changes were made:
+
+  - React components and hooks were re-implemented as Angular standalone
+    components, services and signals.
+  - The React-specific HAST-to-JSX runtime (hast-util-to-jsx-runtime) was
+    replaced by a custom HAST → Angular DOM renderer (lib/hast/*).
+  - The unified markdown pipeline was wrapped in an Angular injectable
+    service (MarkdownService).
+
+The original Apache-2.0 license text is retained in the LICENSE file.
